@@ -1,0 +1,16 @@
+C:\Users\Zeliboba\source\repos\Paradigm_Object\Paradigm_Object\bin\Debug\net10.0\Paradigm_Object.exe
+C:\Users\Zeliboba\source\repos\Paradigm_Object\Paradigm_Object\bin\Debug\net10.0\Paradigm_Object.deps.json
+C:\Users\Zeliboba\source\repos\Paradigm_Object\Paradigm_Object\bin\Debug\net10.0\Paradigm_Object.runtimeconfig.json
+C:\Users\Zeliboba\source\repos\Paradigm_Object\Paradigm_Object\bin\Debug\net10.0\Paradigm_Object.runtimeconfig.dev.json
+C:\Users\Zeliboba\source\repos\Paradigm_Object\Paradigm_Object\bin\Debug\net10.0\Paradigm_Object.dll
+C:\Users\Zeliboba\source\repos\Paradigm_Object\Paradigm_Object\bin\Debug\net10.0\Paradigm_Object.pdb
+C:\Users\Zeliboba\source\repos\Paradigm_Object\Paradigm_Object\obj\Debug\net10.0\Paradigm_Object.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Zeliboba\source\repos\Paradigm_Object\Paradigm_Object\obj\Debug\net10.0\Paradigm_Object.AssemblyInfoInputs.cache
+C:\Users\Zeliboba\source\repos\Paradigm_Object\Paradigm_Object\obj\Debug\net10.0\Paradigm_Object.AssemblyInfo.cs
+C:\Users\Zeliboba\source\repos\Paradigm_Object\Paradigm_Object\obj\Debug\net10.0\Paradigm_Object.csproj.CoreCompileInputs.cache
+C:\Users\Zeliboba\source\repos\Paradigm_Object\Paradigm_Object\obj\Debug\net10.0\Paradigm_Object.dll
+C:\Users\Zeliboba\source\repos\Paradigm_Object\Paradigm_Object\obj\Debug\net10.0\refint\Paradigm_Object.dll
+C:\Users\Zeliboba\source\repos\Paradigm_Object\Paradigm_Object\obj\Debug\net10.0\Paradigm_Object.pdb
+C:\Users\Zeliboba\source\repos\Paradigm_Object\Paradigm_Object\obj\Debug\net10.0\Paradigm_Object.genruntimeconfig.cache
+C:\Users\Zeliboba\source\repos\Paradigm_Object\Paradigm_Object\obj\Debug\net10.0\ref\Paradigm_Object.dll
+C:\Users\Zeliboba\source\repos\Paradigm_Object\Paradigm_Object\obj\Debug\net10.0\Paradigm.53B288C5.Up2Date
